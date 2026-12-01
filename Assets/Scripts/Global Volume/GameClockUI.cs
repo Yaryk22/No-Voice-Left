@@ -17,11 +17,11 @@ public class GameClockUI : MonoBehaviour
 
         string period;
 
-        if (hour >= 7 && hour < 12)
+        if (hour >= 5 && hour < 12)
             period = "РАНОК";
         else if (hour >= 12 && hour < 17)
             period = "ДЕНЬ";
-        else if (hour >= 17 && hour < 20)
+        else if (hour >= 17 && hour < 19)
             period = "ВЕЧІР";
         else
             period = "НІЧ";
